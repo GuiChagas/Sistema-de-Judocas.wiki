@@ -1,7 +1,9 @@
 # Casos de Uso
 
 ## Esquemático
+![image](https://user-images.githubusercontent.com/56607025/203490767-316e7de4-c23b-4641-84b4-54063fe361b6.png)
 
+## Formulário de casos de uso
 
 Caso de Uso | E1 - Adicionar Aluno
 -- | --
