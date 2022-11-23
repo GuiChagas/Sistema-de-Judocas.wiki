@@ -111,7 +111,7 @@ Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13,
 <body>
 <!--StartFragment--><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Esta seção lista todos os requisitos detalhados para FPIJ-App</p>
 
-Cód. do Requisito | Descrição
+Código do Requisito | Descrição
 -- | --
 E-1.1 | O sistema deve permitir o secretário a cadastrar alunos
 E-1.2 | O Sistema deve permitir ao secretário selecionar um aluno, uma entidade relacionada a ele e um professor
@@ -136,7 +136,7 @@ E-9.1 | O sistema deve permitir que o secretário consiga buscar entidades por m
 E-9.2 | Caso o filtro de nome no campo de busca esteja vazio, o sistema deve retornar todas as entidades no sistema
 E-10 | O sistema deve permitir a impressão e visualização de relatórios de alunos, entidades e professores no sistema por parte do secretário
 E-12.1 | O sistema deve permitir emissão da carteira de filiado depois de realizado o cadastro, conforme especificado nos requisitos E-1 e E-4
-E-12.2 | Somente serão emitidas outras vias da carteira de filiado em casos onde se comprove a perda, roubo ou ilegibilidade dos dados
+E-12.2 | Outras vias da carteira de filiado serão emitidas apenas em casos onde a perda, furto ou roubo seja comprovada
 
 <!--EndFragment-->
 </body>
