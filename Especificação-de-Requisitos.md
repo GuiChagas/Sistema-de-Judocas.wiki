@@ -97,3 +97,47 @@ Relatório de aniversariantes do mês | H | 15 | Permite a emissão de relatóri
 <!--EndFragment-->
 </body>
 </html>
+
+## 4.4 Aplicações
+
+
+FFIJ-App: Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.
+Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15.
+
+## 4.5 Requisitos detalhados de Casos de Uso
+
+### 4.5.1 
+<html>
+<body>
+<!--StartFragment--><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Esta seção lista todos os requisitos detalhados para FPIJ-App</p>
+
+Cód. do Requisito | Descrição
+-- | --
+E-1.1 | O sistema deve permitir o secretário a cadastrar alunos
+E-1.2 | O Sistema deve permitir ao secretário selecionar um aluno, uma entidade relacionada a ele e um professor
+E-1.3 | No cadastro, o sistema deve permitir a geração do número de registro de um aluno
+E-1.4 | Após cadastrar um novo aluno, o sistema deve emitir a carteira de filiado
+E-2.1 | O sistema deve permitir ao secretário atualizar os dados dos alunos cadastrados
+E-2.2 | O sistema deve buscar os dados de alunos através do que foi especificado no Requisito E-3
+E-3.1 | O sistema deve permitir ao Secretário obter dados de alunos por meio de seu número de registro ou nome
+E-3.2 | O sistema deve retornar todos os alunos cadastrados se, no filtro, o número de registro e nome estiverem vazios
+E-4.1 | O sistema deve permitir que o secretário insira novos professores por meio de dados cadastrais
+E-4.2 | O sistema deve permitir que o secretário insira novas entidades relacionadas a um professor, conforme especificado no requisito E-7
+E-4.3 | No cadastro, o sistema deve permitir a geração do número de registro do Professor
+E-4.4 | Depois de realizado o cadastro do novo aluno, o sistema deve emitir sua carteira de filiado conforme especificado no requisito E-11
+E-5.1 | O sistema deve permitir a atualização dos dados de professores por parte do secretário
+E-5.2 | O sistema deve retornar os dados de professores conforme especificado no requisito E-6
+E-6.1 | O sistema deve permitir que o secretário busque dados de professores por meio de seu número de registro ou nome
+E-6.2 | O sistema deve retornar todos os professores cadastrados se, no filtro, o número de registro e nome estiverem vazios
+E-7 | O sistema deve permitir que o secretário insira entidades que serão exibidas conforme os requisitos E-1 e E-4
+E-8.1 | O sistema deve permitir que o secretário atualize dados de entidades
+E-8.2 | O sistema deve retornar os dados das entidades conforme especificado no requisito E-9
+E-9.1 | O sistema deve permitir que o secretário consiga buscar entidades por meio de seu nome
+E-9.2 | Caso o filtro de nome no campo de busca esteja vazio, o sistema deve retornar todas as entidades no sistema
+E-10 | O sistema deve permitir a impressão e visualização de relatórios de alunos, entidades e professores no sistema por parte do secretário
+E-12.1 | O sistema deve permitir emissão da carteira de filiado depois de realizado o cadastro, conforme especificado nos requisitos E-1 e E-4
+E-12.2 | Somente serão emitidas outras vias da carteira de filiado em casos onde se comprove a perda, roubo ou ilegibilidade dos dados
+
+<!--EndFragment-->
+</body>
+</html>
