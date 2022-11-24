@@ -72,44 +72,27 @@ A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um 
 
 ## 4.3 Casos de Uso
 
-<html>
-<body>
-<!--StartFragment-->
-
 Nome do Caso de Uso | Prioridade | N° | Descrição
 -- | -- | -- | --
 Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema.
 Atualizar Aluno | E | 2 | Este caso de uso permite ao Secretário atualizar os dados de um aluno.
-Apagar Aluno | E | 3 | Este caso de uso permite ao Secretário apagar do sistema o registro de um aluno.
 Buscar Aluno | E | 4 | Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro.
 Adicionar Professor | E | 5 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema.
 Atualizar Professor | E | 6 | Este caso de uso permite ao Secretário atualizar os dados de um professor.
-Apagar Professor | E | 7 | Este caso de uso permite ao Secretário apagar do sistema o registro de um professor.
 Buscar Professor | E | 8 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro.
 Adicionar Entidade | E | 9 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema.
 Atualizar Entidade | E | 10 | Este caso de uso permite ao Secretário atualizar os dados de uma entidade.
-Apagar Entidade | E | 11 | Este caso de uso permite ao Secretário apagar do sistema o registro de uma entidade.
 Buscar Entidade | E | 12 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ.
-Emitir Relatórios | H | 13 | Permite emitir relatórios referentes a Alunos, Professores e Entidades.
-Emitir Carteira de Filiado | H | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno).
-Relatório de aniversariantes do mês | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente.
-
-<!--EndFragment-->
-</body>
-</html>
 
 ## 4.4 Aplicações
 
-
 FFIJ-App: Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.
-Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15.
+Utiliza os Casos de Uso: E1, E2, E4, E5, E6, E8, E9, E10, E12.
 
 ## 4.5 Requisitos detalhados de Casos de Uso
 
 ### 4.5.1 
-<html>
-<body>
-<!--StartFragment--><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Esta seção lista todos os requisitos detalhados para FPIJ-App</p>
+Esta seção lista todos os requisitos detalhados para FPIJ-App
 
 Código do Requisito | Descrição
 -- | --
@@ -137,7 +120,3 @@ E-9.2 | Caso o filtro de nome no campo de busca esteja vazio, o sistema deve ret
 E-10 | O sistema deve permitir a impressão e visualização de relatórios de alunos, entidades e professores no sistema por parte do secretário
 E-12.1 | O sistema deve permitir emissão da carteira de filiado depois de realizado o cadastro, conforme especificado nos requisitos E-1 e E-4
 E-12.2 | Outras vias da carteira de filiado serão emitidas apenas em casos onde a perda, furto ou roubo seja comprovada
-
-<!--EndFragment-->
-</body>
-</html>
