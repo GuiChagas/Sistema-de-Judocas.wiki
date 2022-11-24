@@ -114,3 +114,17 @@ Fluxo de Eventos | 1. O Secretário seleciona a opção “Atualizar Entidade”
 Fluxo Alternativo | 10.a Dados inválidos foram fornecidos10.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;10.a.2 Retorna para o passo 2.10.b Dados obrigatórios não foram fornecidos10.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;10.b.2 Retorna para o passo 2.
 Pós-condições |  
 Requisitos não-funcionais relacionados | E1-1. UsabilidadeE1-2. Integridade de Dados
+
+
+Caso de Uso | E12 - Buscar Entidade
+-- | --
+Descrição | Pesquisa por entidades cadastradas no sistema
+Ator(es) | Secretário
+Prioridade | Alta
+Risco | Baixo
+Pré-condições / Suposições | 1. Já existem entidades cadastradas no sistema;2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;3. O secretário está com o sistema iniciado na tela principal.
+Trigger | O Secretário necessita dos dados de uma entidade; Atualização de entidade;
+Fluxo de Eventos | 1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;2. O Sistema exibe a tela de busca de entidades;3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;4. O Secretário seleciona a opção “Buscar”;5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.
+Fluxo Alternativo | 4.a O Sistema não encontrou nenhuma Entidade com os dados informados4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;4.a.2 Retorna para o passo 2.
+Pós-condições |  
+Requisitos não-funcionais relacionados | E1-1. Performance
