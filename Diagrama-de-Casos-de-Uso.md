@@ -32,19 +32,6 @@ Fluxo Alternativo | 3.1) O Secretário não sabe o número de registro do Aluno;
 Pós-condições | ...
 Requisitos não-funcionais relacionados | E1-1. Usabilidade / E1-2. Confiablidade 
 
-Caso de Uso | E3 - Apagar Aluno
--- | --
-Descrição | Apaga os dados do aluno do sistema
-Ator(es) | Secretário
-Prioridade | Alta
-Risco | Baixo
-Pré-condições | 1. O secretário está com o sistema iniciado na tela principal.
-Trigger |  
-Fluxo de Eventos | 
-Fluxo Alternativo | 
-Pós-condições | 
-Requisitos não-funcionais relacionados | 
-
 Caso de Uso | E4 - Buscar Aluno
 -- | --
 Descrição | Pesquisa por alunos cadastrados no sistema
@@ -85,3 +72,45 @@ Fluxo de Eventos | 1. O Secretário seleciona a opção “Atualizar Professor�
 Fluxo Alternativo | 3.a. O Secretário não sabe o número de registro do Professor3.a.1 O Secretário seleciona a opção “Procurar Professor”3.a.2 O Sistema mostra a tela de busca de professores;3.a.3 O Secretário fornece ao sistema os dados conhecidos sobre o professor;3.a.4 O Secretário seleciona a opção “Buscar”;3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores;3.a.6 O Secretário seleciona o Professor que está procurando.3.a.7 O Sistema retorna para a tela de atualização de professores.3.a.8. Retorna para o passo 47.a Dados inválidos foram fornecidos7.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;7.a.2 Retorna para o passo 2.7.b Dados obrigatórios não foram fornecidos7.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;7.b.2 Retorna para o passo 2.
 Pós-condições |  
 Requisitos não-funcionais relacionados | E1-1. UsabilidadeE1-2. Confiabilidade
+
+
+Caso de Uso | E8 - Buscar Professor
+-- | --
+Descrição | Pesquisa por professores cadastrados no sistema
+Ator(es) | Secretário
+Prioridade | Alta
+Risco | Baixo
+Pré-condições / Suposições | 1. Já existem professores cadastrados no sistema;2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;3. O secretário está com o sistema iniciado na tela principal.
+Trigger | O Secretário necessita dos dados de um professor; Atualização de professor;
+Fluxo de Eventos | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;2. O Sistema exibe a tela de busca de professores;3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;4. O Secretário seleciona a opção “Buscar”;5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.
+Fluxo Alternativo | 4.a O Sistema não encontrou nenhum Professor com os dados informados4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;4.a.2 Retorna para o passo 2.
+Pós-condições |  
+Requisitos não-funcionais relacionados | E1-1. Performance
+
+
+Caso de Uso | E9 - Adicionar Entidade
+-- | --
+Descrição | Registra uma Entidade no sistema
+Ator(es) | Secretário
+Prioridade | Alta
+Risco | Baixo
+Pré-condições / Suposições | 1. O secretário está com o sistema iniciado na tela principal.2. O secretário possui as informações necessárias da entidade que o professor ministra aulas e ainda não está cadastrada no sistema
+Trigger | Uma nova entidade oferecer prática de Judô;
+Fluxo de Eventos | 1. O Secretário seleciona a opção “Cadastrar Entidade” no sistema;2. O Sistema exibe a tela de cadastro de entidades;3. O Secretário insere os dados da Entidade no Sistema;4. O Secretário seleciona a opção “Confirmar Cadastro”;5. O Sistema confirma o cadastro da Entidade.
+Fluxo Alternativo | 4.a Dados inválidos foram fornecidos4.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;4.a.2 Retorna para o passo 2.4.b Dados obrigatórios não foram fornecidos4.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;4.b.2 Retorna para o passo 2.
+Pós-condições |  
+Requisitos não-funcionais relacionados | E1-1. UsabilidadeE1-2. Confiabilidade
+
+
+Caso de Uso | E10 – Atualizar Entidade
+-- | --
+Descrição | Atualiza os dados de uma Entidade previamente cadastrada no sistema.
+Ator(es) | Secretário
+Prioridade | Alta
+Risco | Baixo
+Pré-condições / Suposições | 1. O Secretário está com o sistema iniciado na tela principal.
+Trigger | Mudanças nos dados da Entidade são notificados ao Secretário.
+Fluxo de Eventos | 1. O Secretário seleciona a opção “Atualizar Entidade” no sistema;2. O Sistema exibe a tela de busca de entidades;3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade a ser atualizada;4. O Secretário seleciona a opção "Buscar";5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades;6. O Secretário seleciona a Entidade que está procurando;7. O Sistema exibe a tela de atualização de entidades;8. O Sistema exibe os dados da Entidade a ser atualizada selecionada;9. O Secretário fornece os novos dados da Entidade;10. O Secretário seleciona a opção “Atualizar Dados”;11. O Sistema confirma a atualização dos dados da Entidade;
+Fluxo Alternativo | 10.a Dados inválidos foram fornecidos10.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;10.a.2 Retorna para o passo 2.10.b Dados obrigatórios não foram fornecidos10.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;10.b.2 Retorna para o passo 2.
+Pós-condições |  
+Requisitos não-funcionais relacionados | E1-1. UsabilidadeE1-2. Integridade de Dados
