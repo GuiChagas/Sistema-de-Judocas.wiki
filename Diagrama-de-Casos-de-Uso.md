@@ -1,7 +1,7 @@
 # Casos de Uso
 
 ## Esquemático
-![image](https://user-images.githubusercontent.com/56607025/203698445-059f1bc6-85c1-4ea1-a171-7ba220f1527d.png)
+![image](https://user-images.githubusercontent.com/56607025/203866715-2d819bcc-005a-4138-bf83-a8e8b7692d83.png)
 
 ## Formulário de casos de uso
 
