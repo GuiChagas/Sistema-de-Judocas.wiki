@@ -32,6 +32,19 @@ Fluxo Alternativo | 3.1) O Secretário não sabe o número de registro do Aluno;
 Pós-condições | ...
 Requisitos não-funcionais relacionados | E1-1. Usabilidade / E1-2. Confiablidade 
 
+Caso de Uso | E3 - Apagar Aluno
+-- | --
+Descrição | Apaga os dados do aluno do sistema
+Ator(es) | Secretário
+Prioridade | Alta
+Risco | Baixo
+Pré-condições | 1. O secretário está com o sistema iniciado na tela principal.
+Trigger |  
+Fluxo de Eventos | 
+Fluxo Alternativo | 
+Pós-condições | 
+Requisitos não-funcionais relacionados | 
+
 Caso de Uso | E4 - Buscar Aluno
 -- | --
 Descrição | Pesquisa por alunos cadastrados no sistema
