@@ -27,7 +27,7 @@ Verificar se os campos estão vazios
 Preencher o campo "Registro Cbj" = 1111
 Preencher o campo "Nome" = Diego Souza
 Preencher o campo "CPF" = 123.456.789-10
-Preencher o campo "RG" = 121.345.678-9
+Preencher o campo "RG" = 12.345.678-9
 Preencher o campo "Órgão Emissor" = SSP
 Preencher o campo "E-mail" = dsouzaa@gmail.com
 Preencher o campo "Data de nascimento" = 01/01/1911
@@ -36,7 +36,7 @@ Preencher o campo "Telefone 2" = (11) 1111-1111
 Selecionar a opção "Confirmar cadastro"
 Verificar se foi retornada uma mensagem confirmando a filiação do aluno e fornecendo o seu número de filiado.
 
-#### 1.2.2 - Cenário 02
+### 1.2.2 - Cenário 02
 Sistema está na tela inicial;
 Selecionar a opção "Cadastrar Aluno";
 Após exibir a tela de cadastro de aluno:
@@ -53,7 +53,7 @@ Preencher o campo "Telefone 2" = (11) 1111-1111;
 Selecionar "Confirmar cadastro";
 Verificar se o retorno foi uma mensagem informando que há dados inválidos inseridos;
 
-#### 1.2.3 - Cenário 03
+### 1.2.3 - Cenário 03
 Sistema está na tela inicial;
 Selecionar a opção "Cadastrar Aluno";
 Após exibir a tela de cadastro de aluno:
@@ -186,77 +186,74 @@ Selecionar "Cadastrar Professor";
 Verificar se os campos estão vazios;
 Verificar se o professor já possui registro de aluno;
 Selecionar a opção "Não";
-Preencher o campo "Registro Cbj" = 1583;
-Preencher o campo "Nome" = Leandro Souza;
-Preencher o campo "CPF" = 869.559.830-67;
-Preencher o campo "RG" = 12.405.733-0;
-Preencher o campo "Órgão Emissor" = SSP;
-Preencher o campo "E-mail" = [leandro.souza@gmail.com](mailto:leandro.souza@gmail.com);
-Preencher o campo "Data de nascimento" = 20/05/2002;
-Preencher o campo "Telefone 1" = (65) 2736-1335;
-Preencher o campo "Telefone 2" = (99) 3566-8584;
-Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP;
-Selecionar a opção "Confirmar cadastro";
-Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
+Preencher os campos "Registro Cbj" = 1583;
+"Nome" = José Roberto de Jesus;
+"CPF" = 111.222.333-45;
+"RG" = 12.405.733-0;
+"Órgão Emissor" = SSP;
+"E-mail" = [zeroberto.jesus@gmail.com](zeroberto.jesus@gmail.com);
+"Data de nascimento" = 11/12/2000;
+"Telefone 1" = (11) 1111-2222;
+"Telefone 2" = (11) 3333-4444;
+Selecionar as entidades nas quais o professor dá aula = Escola de Judô de SP;
+Selecionar "Confirmar cadastro";
+Verificar se o cadastro do professor foi um sucesso e se seu número de registro foi fornecido.
 
 
-1.4.3.2 - Cenário 02
-Assegurar que o sistema esteja iniciado na tela principal.
-Selecionar a opção "Cadastrar Professor"
-Após exibir a tela de cadastro de professor:
-Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
-Confirmar a mensagem retornada selecionando a opção "Sim"
-Selecionar a opção "Buscar Aluno"
-Após exibir a tela de busca do aluno a ser promovido a professor:
-Verificar se os campos estão vazios
-Preencher o campo "Nome" = Reginaldo Borba
-Selecionar a opção "Buscar"
-Verificar se o aluno Reginaldo Borba consta na lista de possíveis alunos retornada
-Selecionar o aluno Reginaldo Borba
-Após exibir a tela de cadastro de professor:
+### 4.1.2 - Cenário 02
+Sistema iniciado na tela principal;
+Selecionar "Cadastrar Professor";
+Confirmar que o professor já possui registro de aluno a partir da mensagem exibida na tela;
+Confirmar selecionando a opção "Sim";
+Selecionar a opção "Buscar Aluno";
+Verificar se os campos estão vazios;
+Preencher o campo "Nome" = José Roberto de Jesus;
+Selecionar "Buscar";
+Verificar se o aluno está na lista de alunos cadastrados;
+Selecionar o aluno José Roberto de Jesus
 Verificar se os campos estão atualizados com os dados do aluno
-Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
+Selecionar as entidades nas quais o professor dá aula = Escola de Judô de SP;
 Selecionar a opção "Confirmar Cadastro"
 Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
-1.4.3.3 - Cenário 03
-Assegurar que o sistema esteja iniciado na tela principal.
-Selecionar a opção "Cadastrar Professor"
-Após exibir a tela de cadastro de professor:
-Verificar se os campos estão vazios
+
+
+### 4.1.3 - Cenário 03
+Sistema iniciado na tela principal;
+Selecionar "Cadastrar Professor";
+Verificar se os campos estão vazios;
 Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
 Negar a mensagem retornada selecionando a opção "Não"
-Preencher o campo "Registro Cbj" = 1583
-Preencher o campo "Nome" = @L3andro S0uza
-Preencher o campo "CPF" = 869559.830-67a
-Preencher o campo "RG" = 12405.7330
-Preencher o campo "Órgão Emissor" = SSP
-Preencher o campo "E-mail" = [leandro.souza@gmail.com](mailto:leandro.souza@gmail.com)
-Preencher o campo "Data de nascimento" = 20/05/2002
-Preencher o campo "Telefone 1" = (65) 2736-1335
-Preencher o campo "Telefone 2" = (99) 3566-8584
-Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
-Selecionar a opção "Confirmar cadastro"
-Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
-1.4.3.4 - Cenário 04
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que o professor não tenha sido cadastrado previamente.
-Selecionar a opção "Cadastrar Professor"
-Após exibir a tela de cadastro de professor:
-Verificar se os campos estão vazios
-Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
-Negar a mensagem retornada selecionando a opção "Não"
-Manter vazio o campo "Registro Cbj" = ""
-Preencher o campo "Nome" = Leandro Souza
-Preencher o campo "CPF" = ""
-Preencher o campo "RG" = 12.405.733-0
-Preencher o campo "Órgão Emissor" = SSP
-Preencher o campo "E-mail" = [leandro.souza@gmail.com](mailto:leandro.souza@gmail.com)
-Preencher o campo "Data de nascimento" = 20/05/2002
-Preencher o campo "Telefone 1" = (65) 2736-1335
-Preencher o campo "Telefone 2" = (99) 3566-8584
-Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
-Selecionar a opção "Confirmar cadastro"
-Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
+Preencher os campos "Registro Cbj" = 1583;
+"Nome" = José Roberto de Jesus;
+"CPF" = abc.222.333-45;
+"RG" = 12405.733-0;
+"Órgão Emissor" = SSP;
+"E-mail" = [zeroberto.jesus@gmail.com](zeroberto.jesus@gmail.com);
+"Data de nascimento" = 11/12/2000;
+"Telefone 1" = (11) 1111-2222;
+"Telefone 2" = (11) 3333-4444;
+Selecionar as entidades nas quais o professor dá aula = Escola de Judô de SP;
+Selecionar "Confirmar cadastro";
+Verificar se a mensagem informando que dados inválidos foram fornecidos é exibida.
+
+### 4.1.4 - Cenário 04
+Sistema iniciado na tela principal;
+Selecionar "Cadastrar Professor";
+Verificar se os campos estão vazios;
+Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno;
+Negar a mensagem selecionando "Não";
+Deixar vazio o campo "Registro Cbj" = ""
+"Nome" = José Roberto de Jesus;
+"CPF" = "";
+"RG" = 12.405.733-0;
+"Órgão Emissor" = SSP;
+"E-mail" = [zeroberto.jesus@gmail.com](zeroberto.jesus@gmail.com);
+"Data de nascimento" = 11/12/2000;
+"Telefone 1" = (11) 1111-2222;
+"Telefone 2" = (11) 3333-4444;
+Selecionar as entidades nas quais o professor dá aula = Escola de Judô de SP;
+Selecionar "Confirmar cadastro";
+Verificar se a mensagem informando que dados obrigatórios estão faltando foi retornada.
 
 
 1.5 - E6: Atualizar Professor
