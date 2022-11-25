@@ -383,12 +383,11 @@ Selecionar "Confirmar cadastro";
 Verificar se o retorno foi uma mensagem de erro de que dados obrigatórios não foram fornecidos.
 
 
-1.8 - E10: Atualizar Entidade
-1.8.1 - Tabela de Cenários
-Cenários	Sequência de Fluxos
-Cenário 01	Fluxo principal	
-Cenário 02	Fluxo principal	Fluxo alternativo 10.a
-Cenário 03	Fluxo principal	Fluxo alternativo 10.b
+# 8 - E10: Atualizar Entidade
+
+Cenários: Cenário 01 - Fluxo principal;	
+Cenário 02 - Fluxo principal - Fluxo alternativo 10.1;
+Cenário 03 - Fluxo principal - Fluxo alternativo 10.2;
 1.8.2 - Tabela de Decisão
 Tabela de Decisão
 Cenário	01	02	03
