@@ -135,7 +135,6 @@ Nome | Preenchido | Preenchido
 Pós-condição | Retorna lista de alunos procurados. | Erro: Nenhum aluno foi encontrado.
 
 ## 3.1 - Testes
-Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
 
 ### 3.1.1 - Cenário 01
 Sistema iniciado na tela principal;
@@ -264,9 +263,6 @@ Cenário 02 - Fluxo principal - Fluxo alternativo 3.1;
 Cenário 03 - Fluxo principal - Fluxo alternativo 7.1;
 Cenário 04 - Fluxo principal - Fluxo alternativo 7.2;
 
-<html>
-<body>
-<!--StartFragment-->
 
 Cenário | 01 | 02 | 03 | 04
 -- | -- | -- | --
@@ -326,7 +322,6 @@ Nome | Preenchido | Preenchido
 Pós-condição | O sistema retorna uma lista de professores. | Erro: Nenhum professor foi encontrado com os dados fornecidos.
 
 ## 6.1 - Testes
-Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
 
 ### 6.1.1 Cenário 01
 Sistema iniciado na tela principal;
@@ -417,34 +412,30 @@ Selecionar "Atualizar Dados";
 Verificar se o retorno foi "Sucesso";
 
 ### 8.1.2 Cenário 02
-Assegurar que a entidade esteja cadastrada.
-Selecionar a opção “Atualizar Entidade”
-Após exibir a tela de busca da entidade a ser atualizada:
-Verificar se os campos estão vazios
-Preencher o campo "Nome" = Escola de Judô de SP
-Verificar se a entidade consta consta na lista de possíveis entidades retornada
-Selecionar a entidade Escola de Judô de SP
-Após exibir a tela de atualização de entidades:
-Verificar se os campos foram preenchidos com os dados da entidade selecionada
-Preencher o campo "Nome" = "Judo rj!@#"
-Preencher o campo "CNPJ" = 53557364000133!@#$
-Selecionar opção "Atualizar Dados"
-Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
+Verificar se a entidade foi cadastrada;
+Selecionar “Atualizar Entidade”;
+Verificar se os campos estão vazios;
+Preencher "Nome com "Escola de Judô de SP";
+Verificar se a entidade está na lista entidades cadastradas;
+Selecionar a entidade;
+Verificar se os campos foram todos preenchidos;
+Preencher "Nome" com "NJ!";
+"CNPJ" com "arrozes$";
+Selecionar "Atualizar Dados";
+Verificar se a mensagem informando que dados inválidos foram inseridos é exibida.
 
 ### 8.1.3 Cenário 03
-Assegurar que a entidade esteja cadastrada.
-Selecionar a opção “Atualizar Entidade”
-Após exibir a tela de busca da entidade a ser atualizada:
-Verificar se os campos estão vazios
-Preencher o campo "Nome = Escola de Judô de SP
-Verificar se a entidade consta consta na lista de possíveis entidades retornada
-Selecionar a entidade Escola de Judô de SP
-Após exibir a tela de atualização de entidades:
-Verificar se os campos foram preenchidos com os dados da entidade selecionada
-Deixar vazio o campo "Nome" = ""
-Deixar vazio o campo "CNPJ" = ""
-Selecionar opção "Atualizar Dados"
-Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
+Verificar se a entidade foi cadastrada;
+Selecionar “Atualizar Entidade”;
+Verificar se os campos estão vazios;
+Preencher "Nome com "Escola de Judô de SP";
+Verificar se a entidade está na lista entidades cadastradas;
+Selecionar a entidade;
+Verificar se os campos foram todos preenchidos;
+Deixar vazio "Nome";
+Deixar vazio "CNPJ";
+Selecionar "Atualizar Dados";
+Verificar se a mensagem informando que dados obrigatórios não foram fornecidos foi exibida.
 
 
 # 9 - E12: Buscar Entidade
