@@ -438,38 +438,30 @@ Selecionar "Atualizar Dados";
 Verificar se a mensagem informando que dados obrigatórios não foram fornecidos foi exibida.
 
 
-# 9 - E12: Buscar Entidade
-1.9.1 - Tabela de Cenários
-Cenários	Sequência de Fluxos
-Cenário 01	Fluxo principal	
-Cenário 02	Fluxo principal	Fluxo alternativo 4.a
-1.9.2 - Tabela de Decisão
-Tabela de Decisão
-Cenário	01	02
-Nome	Preenchido	Preenchido
-Pós-condição	Retorna lista de possíveis entidades procuradas.	Erro: Nenhuma entidade foi encontrada com os dados fornecidos.
-1.9.3 - Roteiro de Teste
-Considerar nos roteiros de teste desse caso de uso que apenas a entidade abaixo está cadastrada
+# 9 - Testes buscar entidade
 
-Nome: Escola de Judô de SP
-CNPJ: 53.557.364/0001-33
-Telefone 1: (88) 2236-7495
-Telefone 2: (62) 2873-3737
-1.9.3.1 - Cenário 01
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que a entidade tenha sido cadastrada previamente.
-Selecionar a opção "Pesquisar Entidades"
-Após exibir a tela de busca de entidades:
-Verificar se os campos estão vazios
-Preencher o campo "Nome" = Escola de Judô de SP
-Selecionar a opção "Buscar"
-Verificar se foi retornada uma lista de possíveis entidades procurados.
-1.9.3.2 - Cenário 02
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que a entidade tenha sido cadastrada previamente.
-Selecionar a opção "Pesquisar Entidades"
-Após exibir a tela de busca de entidades:
-Verificar se os campos estão vazios
-Preencher o campo "Nome" = Academia de Judô do Amazonas
-Selecionar a opção "Buscar"
-Verificar se foi retornada uma mensagem informando que não foram encontradas entidades com os dados fornecidos.
+Cenários: Cenário 01 - Fluxo principal;
+Cenário 02 - Fluxo principal - Fluxo alternativo 4.1
+
+Cenário | 01 | 02
+-- | -- | --
+Nome | Preenchido | Preenchido
+Pós-condição | Retorna lista de entidades procuradas. | Erro: Nenhuma entidade encontrada.
+
+## 9.1 - Testes
+
+### 9.1.1 Cenário 01
+Verificar se a entidade foi cadastrada;
+Selecionar "Pesquisar Entidades";
+Verificar se os campos estão vazios;
+Preencher "Nome" com "Escola de Judô de SP";
+Selecionar "Buscar";
+Verificar se foi retornada uma lista entidades procuradas.
+
+### 9.1.2 Cenário 02
+Verificar se a entidade foi cadastrada;
+Selecionar "Pesquisar Entidades";
+Verificar se os campos estão vazios;
+Preencher "Nome" com "nenhuma cademia de judocas";
+Selecionar "Buscar";
+Verificar a mensagem informando que não foram encontradas entidades é exibida.
