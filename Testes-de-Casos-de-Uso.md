@@ -383,41 +383,34 @@ Selecionar "Confirmar cadastro";
 Verificar se o retorno foi uma mensagem de erro de que dados obrigatórios não foram fornecidos.
 
 
-# 8 - E10: Atualizar Entidade
+# 8 - Testes atualizar entidade
 
 Cenários: Cenário 01 - Fluxo principal;	
 Cenário 02 - Fluxo principal - Fluxo alternativo 10.1;
 Cenário 03 - Fluxo principal - Fluxo alternativo 10.2;
-1.8.2 - Tabela de Decisão
-Tabela de Decisão
-Cenário	01	02	03
-Nome	Válido	Inválido	Válido
-CNPJ	Válido	Inválido	Inválido
-Pós-condição	Atualiza Entidade.	Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.
-O sistema retorna à tela de "Atualizar Entidade".	Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.
-O sistema retorna à tela de "Atualizar Entidade".
-1.8.3 - Roteiro de Teste
-Considerar nos roteiros de teste desse caso de uso que apenas a Entidade abaixo está cadastrada:
 
-Nome: Escola de Judô de SP
-CNPJ: 53.557.364/0001-33
-Telefone 1: (88) 2236-7495
-Telefone 2: (62) 2873-3737
-1.8.3.1 - Cenário 01
-Assegurar que a entidade esteja cadastrada.
-Selecionar a opção “Atualizar Entidade”
-Após exibir a tela de busca da entidade a ser atualizada:
-Verificar se os campos estão vazios
-Preencher o campo "Nome" = Escola de Judô de SP
-Verificar se a entidade consta consta na lista de possíveis entidades retornada
-Selecionar a entidade Escola de Judô de SP
-Após exibir a tela de atualização de entidades:
-Verificar se os campos foram preenchidos com os dados da entidade selecionada
-Preencher o campo "Nome" = Escola de Judô do RJ
+Cenário | 01 | 02 | 03
+-- | -- | -- | --
+Nome | Válido | Inválido | Válido
+CNPJ | Válido | Inválido | Inválido
+Pós-condição | Atualiza Entidade. | Erro: O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.O sistema retorna à tela de "Atualizar Entidade". | Erro: O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.O sistema retorna à tela de "Atualizar Entidade".
+
+## 8.1 - Testes
+
+### 8.1.1 Cenário 01
+Verificar se a entidade foi cadastrada;
+Selecionar “Atualizar Entidade”;
+Verificar se os campos estão vazios;
+Preencher "Nome" com "Escola de Judô de SP";
+Verificar se a entidade está na lista entidades cadastradas;
+Selecionar a entidade para atualizá-la;
+Verificar se os campos foram preenchidos;
+Preencher o campo "Nome" = Escola de Judô do Alabama
 Preencher o campo "CNPJ" = 53.557.364/0001-33
-Selecionar opção "Atualizar Dados"
-Verificar se foi retornada uma mensagem confirmando a atualização da entidade.
-1.8.3.2 - Cenário 02
+Selecionar "Atualizar Dados";
+Verificar se o retorno foi "Sucesso";
+
+### 8.1.2 Cenário 02
 Assegurar que a entidade esteja cadastrada.
 Selecionar a opção “Atualizar Entidade”
 Após exibir a tela de busca da entidade a ser atualizada:
@@ -431,7 +424,8 @@ Preencher o campo "Nome" = "Judo rj!@#"
 Preencher o campo "CNPJ" = 53557364000133!@#$
 Selecionar opção "Atualizar Dados"
 Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
-1.8.3.3 - Cenário 03
+
+### 8.1.3 Cenário 03
 Assegurar que a entidade esteja cadastrada.
 Selecionar a opção “Atualizar Entidade”
 Após exibir a tela de busca da entidade a ser atualizada:
@@ -447,7 +441,7 @@ Selecionar opção "Atualizar Dados"
 Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
 
-1.9 - E12: Buscar Entidade
+# 9 - E12: Buscar Entidade
 1.9.1 - Tabela de Cenários
 Cenários	Sequência de Fluxos
 Cenário 01	Fluxo principal	
