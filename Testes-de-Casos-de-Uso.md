@@ -2,8 +2,8 @@ Testes de Casos de Uso
 
 # 1 - Testes adicionar aluno
 Cenários: Cenário 01 - Fluxo principal;  
-Cenário 02 - Fluxo principal - Fluxo alternativo 4.a;
-Cenário 03 - Fluxo principal - Fluxo alternativo 4.b;
+Cenário 02 - Fluxo principal - Fluxo alternativo 4.1;
+Cenário 03 - Fluxo principal - Fluxo alternativo 4.2;
 
 Cenário | 01 | 02 | 03
 -- | -- | -- | --
