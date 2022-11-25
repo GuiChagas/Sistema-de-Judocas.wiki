@@ -127,10 +127,12 @@ Verificar se a mensagem de erro foi retornada.
 Cenários: Cenário 01 - Fluxo principal;	
 Cenário 02 - Fluxo principal - Fluxo alternativo 4.1.
 
+
 Cenário | 01 | 02
+-- | -- | --
 Registro Cbj | Não preenchido | Não Preenchido
 Nome | Preenchido | Preenchido
-Pós-condição | Retorna lista de possíveis alunos procurados. | Erro: Nenhum aluno foi encontrado com os dados fornecidos
+Pós-condição | Retorna lista de alunos procurados. | Erro: Nenhum aluno foi encontrado.
 
 ## 3.1 - Testes
 Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
@@ -175,7 +177,7 @@ Telefone 1 | Válido | Válido | Válido | Válido
 Telefone 2 | Válido | Válido | Válido | Válido
 Telefone 2 | Válido | Válido | Válido | Válido
 Entidades | Válido | Válido | Válido | Válido
-Pós-condição | Cadastrado | Cadastrado | Erro: Dados inválidos. | Erro: Dados obrigatórios estão faltando.
+Pós-condição | Cadastrado | Cadastrado | Erro: dados inválidos. | Erro: dados obrigatórios faltantes.
 
 
 ## 4.1 - Testes
@@ -262,15 +264,19 @@ Cenário 02 - Fluxo principal - Fluxo alternativo 3.1;
 Cenário 03 - Fluxo principal - Fluxo alternativo 7.1;
 Cenário 04 - Fluxo principal - Fluxo alternativo 7.2;
 
+<html>
+<body>
+<!--StartFragment-->
+
 Cenário | 01 | 02 | 03 | 04
 -- | -- | -- | --
 Registro Cbj | Válido | Não preenchido | Válido | Válido
 Nome | Válido | Válido | Inválido | Não informado
 CPF | Válido | Válido | Inválido | Não informado
-Pós-condição | Atualizado | O secretário busca pelo professor que foi atualizado. | Erro: dados inválidos | Erro: dados obrigatórios estão faltando
+Pós-condição | Atualizado | O secretário busca pelo professor já atualizado. | Erro: dados inválidos. | Erro: dados obrigatórios faltantes.
+
 
 ## 5.1 - Teste
-Considerar nos roteiros de teste desse caso de uso que apenas o Professor abaixo está cadastrado:
 
 ### 5.1.1 Cenário 01
 Sistema iniciado na tela principal;
