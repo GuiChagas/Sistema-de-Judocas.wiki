@@ -1,36 +1,19 @@
 # 1. Testes de Casos de Uso
 
-## 1.1 - E1: Adicionar Aluno
-### 1.1.1 - Possíveis Cenários
-Cenários	|Sequência de Fluxos
-Cenário 01	|Fluxo principal	
-Cenário 02	|Fluxo principal	Fluxo alternativo 4.1
-Cenário 03	|Fluxo principal	Fluxo alternativo 4.2
+Cenários: Cenário 01 - Fluxo principal;  
+Cenário 02 - Fluxo principal - Fluxo alternativo 4.a;
+Cenário 03 - Fluxo principal - Fluxo alternativo 4.b;
 
 ### 1.1.2 - Tabela de Decisão
-Tabela de Decisão
-Cenário	01	02	03
-Registro Cbj	Válido	Válido	
-Nome	Válido	Válido	Válido
-CPF	Válido	Inválido	Não preenchido
-RG	Válido	Inválido	Válido
-Órgão Emissor	Válido	Válido	Válido
-E-mail	Válido	Inválido	Válido
-Data de nascimento	Válido	Válido	Válido
-Telefone 1	Válido	Válido	Válido
-Telefone 2	Válido	Válido	Válido
-Pós-condição	Cadastrado
-Emite carteira de filiado.	Erro: dados inválidos
-Solicita que os dados inválidos sejam corrigidos.	Erro: dados obrigatórios faltantes
-Solicita que os dados obrigatórios sejam preenchidos.
-1.1.3 - Roteiro de Teste
-1.1.3.1 - Cenário 01
+
+### 1.1.3 - Testes
+#### 1.1.3.1 - Cenário 01
 Assegurar que o sistema esteja iniciado na tela principal.
 Selecionar a opção "Cadastrar Aluno"
 Após exibir a tela de cadastro de aluno:
 Verificar se os campos estão vazios
 Preencher o campo "Registro Cbj" = 1123
-Preencher o campo "Nome" = Carlos Araújo
+Preencher o campo "Nome" = Felipe Araújo
 Preencher o campo "CPF" = 421.400.500-70
 Preencher o campo "RG" = 50.057.060-7
 Preencher o campo "Órgão Emissor" = SSP
@@ -56,7 +39,7 @@ Preencher o campo "Telefone 1" = (94) 2576-4833
 Preencher o campo "Telefone 2" = (79) 2717-5668
 Selecionar a opção "Confirmar cadastro"
 Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
-1.1.3.3 - Cenário 03
+#### 1.1.3.3 - Cenário 03
 Assegurar que o sistema esteja iniciado na tela principal.
 Selecionar a opção "Cadastrar Aluno"
 Após exibir a tela de cadastro de aluno:
