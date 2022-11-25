@@ -1,13 +1,13 @@
-1. Testes de Casos de Uso
+# 1. Testes de Casos de Uso
 
-1.1 - E1: Adicionar Aluno
-1.1.1 - Tabela de Cenários
-Cenários	Sequência de Fluxos
-Cenário 01	Fluxo principal	
-Cenário 02	Fluxo principal	Fluxo alternativo 4.a
-Cenário 03	Fluxo principal	Fluxo alternativo 4.b
+## 1.1 - E1: Adicionar Aluno
+### 1.1.1 - Possíveis Cenários
+Cenários	|Sequência de Fluxos
+Cenário 01	|Fluxo principal	
+Cenário 02	|Fluxo principal	Fluxo alternativo 4.1
+Cenário 03	|Fluxo principal	Fluxo alternativo 4.2
 
-1.1.2 - Tabela de Decisão
+### 1.1.2 - Tabela de Decisão
 Tabela de Decisão
 Cenário	01	02	03
 Registro Cbj	Válido	Válido	
@@ -72,14 +72,15 @@ Preencher o campo "Telefone 1" = (94) 2576-4833
 Preencher o campo "Telefone 2" = (79) 2717-5668
 Selecionar a opção "Confirmar cadastro"
 Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
-1.2 - E2: Atualizar Aluno
-1.2.1 - Tabela de Cenários
+
+## 1.2 - E2: Atualizar Aluno
+### 1.2.1 - Possíveis Cenários
 Cenários	Sequência de Fluxos
 Cenário 01	Fluxo principal	
-Cenário 02	Fluxo principal	Fluxo alternativo 3.a
-Cenário 03	Fluxo principal	Fluxo alternativo 6.a
-Cenário 04	Fluxo principal	Fluxo alternativo 6.b
-1.2.2 - Tabela de Decisão
+Cenário 02	Fluxo principal	Fluxo alternativo 3.1
+Cenário 03	Fluxo principal	Fluxo alternativo 6.1
+Cenário 04	Fluxo principal	Fluxo alternativo 6.2
+1.2.2 - Decisão
 Tabela de Decisão
 Cenário	01	02	03	04
 Registro Cbj	Válido	Não preenchido	Válido	Válido
