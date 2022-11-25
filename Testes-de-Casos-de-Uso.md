@@ -264,20 +264,12 @@ Cenário 03 - Fluxo principal - Fluxo alternativo 7.1;
 Cenário 04 - Fluxo principal - Fluxo alternativo 7.2;
 
 
-<html>
-<body>
-<!--StartFragment-->
-
 Cenário | 01 | 02 | 03 | 04
 -- | -- | -- | --
 Registro Cbj | Válido | Não preenchido | Válido | Válido
 Nome | Válido | Válido | Inválido | Não informado
 CPF | Válido | Válido | Inválido | Não informado
 Pós-condição | Atualizado | Busca pelo professor já atualizado. | Erro: Dados inválidos. | Erro: Dados obrigatórios faltantes.
-
-<!--EndFragment-->
-</body>
-</html>
 
 
 ## 5.1 - Teste
