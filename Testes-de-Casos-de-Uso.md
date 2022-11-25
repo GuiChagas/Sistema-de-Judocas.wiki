@@ -1,252 +1,205 @@
-# 1. Testes de Casos de Uso
+Testes de Casos de Uso
 
+# 1 - Testes adicionar aluno
 Cenários: Cenário 01 - Fluxo principal;  
 Cenário 02 - Fluxo principal - Fluxo alternativo 4.a;
 Cenário 03 - Fluxo principal - Fluxo alternativo 4.b;
 
-### 1.1.2 - Tabela de Decisão
+Cenário | 01 | 02 | 03
+-- | -- | -- | --
+Registro Cbj | Válido | Inválido | Não preenchido
+Nome | Válido | Válido | Válido
+CPF | Válido | Válido | Válido 
+RG | Válido | Válido | Válido
+Órgão Emissor | Válido | Válido | Válido
+E-mail | Válido | Válido | Válido
+Data de nascimento | Válido | Válido | Válido
+Telefone 1 | Válido | Válido | Válido
+Telefone 2 | Válido | Válido | Válido
+Pós-condição | filiado cadastrado. | Erro: dados inválidos. | Erro: dados obrigatórios estão faltando.
 
-### 1.1.3 - Testes
-#### 1.1.3.1 - Cenário 01
-Assegurar que o sistema esteja iniciado na tela principal.
-Selecionar a opção "Cadastrar Aluno"
+## 1.2 - Testes
+### 1.2.1 - Cenário 01
+Sistema está na tela inicial;
+Selecionar a opção "Cadastrar Aluno";
 Após exibir a tela de cadastro de aluno:
 Verificar se os campos estão vazios
-Preencher o campo "Registro Cbj" = 1123
-Preencher o campo "Nome" = Felipe Araújo
-Preencher o campo "CPF" = 421.400.500-70
-Preencher o campo "RG" = 50.057.060-7
+Preencher o campo "Registro Cbj" = 1111
+Preencher o campo "Nome" = Diego Souza
+Preencher o campo "CPF" = 123.456.789-10
+Preencher o campo "RG" = 121.345.678-9
 Preencher o campo "Órgão Emissor" = SSP
-Preencher o campo "E-mail" = [carlos.araujo@hotmail.com](mailto:carlos.araujo@hotmail.com)
-Preencher o campo "Data de nascimento" = 05/03/1986
-Preencher o campo "Telefone 1" = (94) 2576-4833
-Preencher o campo "Telefone 2" = (79) 2717-5668
+Preencher o campo "E-mail" = dsouzaa@gmail.com
+Preencher o campo "Data de nascimento" = 01/01/1911
+Preencher o campo "Telefone 1" = (11) 1111-1111
+Preencher o campo "Telefone 2" = (11) 1111-1111
 Selecionar a opção "Confirmar cadastro"
 Verificar se foi retornada uma mensagem confirmando a filiação do aluno e fornecendo o seu número de filiado.
-1.1.3.2 - Cenário 02
-Assegurar que o sistema esteja iniciado na tela principal.
-Selecionar a opção "Cadastrar Aluno"
-Após exibir a tela de cadastro de aluno:
-Verificar se os campos estão vazios
-Preencher o campo "Registro Cbj" = 1123
-Preencher o campo "Nome" = Carlos Araújo
-Preencher o campo "CPF" = 42040.500-70
-Preencher o campo "RG" = 50.057.060-7
-Preencher o campo "Órgão Emissor" = SSP
-Preencher o campo "E-mail" = 123carlos.araujo@hotmail
-Preencher o campo "Data de nascimento" = 05/03/1986
-Preencher o campo "Telefone 1" = (94) 2576-4833
-Preencher o campo "Telefone 2" = (79) 2717-5668
-Selecionar a opção "Confirmar cadastro"
-Verificar se foi retornada uma mensagem informando que dados inválidos foram inseridos e que é preciso corrigi-los.
-#### 1.1.3.3 - Cenário 03
-Assegurar que o sistema esteja iniciado na tela principal.
-Selecionar a opção "Cadastrar Aluno"
-Após exibir a tela de cadastro de aluno:
-Verificar se os campos estão vazios
-Manter vazio o campo "Registro Cbj" = ""
-Preencher o campo "Nome" = Carlos Araújo
-Manter vazio o campo "CPF" = ""
-Preencher o campo "RG" = 50057.060-7
-Preencher o campo "Órgão Emissor" = SSP
-Preencher o campo "E-mail" = 123carlos.araujo@hotmail
-Preencher o campo "Data de nascimento" = 05/03/1986
-Preencher o campo "Telefone 1" = (94) 2576-4833
-Preencher o campo "Telefone 2" = (79) 2717-5668
-Selecionar a opção "Confirmar cadastro"
-Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
 
-## 1.2 - E2: Atualizar Aluno
-### 1.2.1 - Possíveis Cenários
-Cenários	Sequência de Fluxos
-Cenário 01	Fluxo principal	
-Cenário 02	Fluxo principal	Fluxo alternativo 3.1
-Cenário 03	Fluxo principal	Fluxo alternativo 6.1
-Cenário 04	Fluxo principal	Fluxo alternativo 6.2
-1.2.2 - Decisão
-Tabela de Decisão
-Cenário	01	02	03	04
-Registro Cbj	Válido	Não preenchido	Válido	Válido
-Nome	Válido	Válido	Inválido	Não preenchido
-Pós-condição	Atualizado	Atualizado	Erro: dados inválidos
-Solicita que os dados inválidos sejam corrigidos.	Erro: dados obrigatórios faltantes
-Solicita que os dados obrigatórios sejam preenchidos.
-1.2.3 - Roteiro de Teste
+#### 1.2.2 - Cenário 02
+Sistema está na tela inicial;
+Selecionar a opção "Cadastrar Aluno";
+Após exibir a tela de cadastro de aluno:
+Verificar se os campos estão vazios;
+Preencher o campo "Registro Cbj" = aaaa;
+Preencher o campo "Nome" = Diego Souza;
+Preencher o campo "CPF" = 123.456.789-10;
+Preencher o campo "RG" = 121.345.678-9;
+Preencher o campo "Órgão Emissor" = SSP;
+Preencher o campo "E-mail" = dsouzaa@gmail.com;
+Preencher o campo "Data de nascimento" = 01/01/1911;
+Preencher o campo "Telefone 1" = (11) 1111-1111;
+Preencher o campo "Telefone 2" = (11) 1111-1111;
+Selecionar "Confirmar cadastro";
+Verificar se o retorno foi uma mensagem informando que há dados inválidos inseridos;
+
+#### 1.2.3 - Cenário 03
+Sistema está na tela inicial;
+Selecionar a opção "Cadastrar Aluno";
+Após exibir a tela de cadastro de aluno:
+Verificar se os campos estão vazios;
+Preencher o campo "Registro Cbj" = null;
+Preencher o campo "Nome" = Diego Souza;
+Preencher o campo "CPF" = 123.456.789-10;
+Preencher o campo "RG" = 121.345.678-9;
+Preencher o campo "Órgão Emissor" = SSP;
+Preencher o campo "E-mail" = dsouzaa@gmail.com;
+Preencher o campo "Data de nascimento" = 01/01/1911;
+Preencher o campo "Telefone 1" = (11) 1111-1111;
+Preencher o campo "Telefone 2" = (11) 1111-1111;
+Selecionar "Confirmar cadastro";
+Verificar se o retorno foi uma mensagem informando que há dados inválidos inseridos.
+
+# 2 - Testes atualizar aluno
+
+Cenários: Cenário 01 - Fluxo principal;	
+Cenário 02 - Fluxo principal - Fluxo alternativo 3.1;
+Cenário 03 - Fluxo principal - Fluxo alternativo 6.1;
+Cenário 04 - Fluxo principal - Fluxo alternativo 6.2;
+
+Cenário | 01 | 02 | 03 | 04
+-- | -- | -- | -- | --
+Registro Cbj | Válido | Não preenchido | Válido | Válido
+Nome         | Válido | Válido | Inválido | Não preenchido
+Pós-condição | Sucesso | Sucesso| Erro: dados inválidos | Erro: dados obrigatórios estão faltando.
+
+## 2.1 - Testes
+
+### 2.1.1 Cenário 01
+Sistema iniciado na tela principal;
+Ter um aluno cadastrado;
+Selecionar a opção "Atualizar Aluno";
+Verificar se o campo "Nome" não está preenchido;
+Preencher o campo "Nome" = João Gomes;
+Verificar se todos os dados foram retornados;
+Atualizar o nome do aluno;
+Preencher o campo "Nome" = João da Silva Gomes;
+Selecionar "Atualizar Dados";
+Verificar se a mensagem de sucesso foi retornada.
+
+### 2.1.2 Cenário 02
+Sistema iniciado na tela principal;
+Ter um aluno cadastrado;
+Selecionar a opção "Atualizar Aluno";
+Verificar se o campo "Registro Cbj" não está preenchido;
+Selecionar "Atualizar Dados";
+Verificar se a mensagem de sucesso foi retornada.
+
+### 2.1.3 - Cenário 03
+Sistema iniciado na tela principal;
+Ter um aluno cadastrado;
+Selecionar a opção "Atualizar Aluno";
+Verificar se o campo "Nome" não está preenchido;
+Preencher o campo "Nome" com %#$$1231
+Selecionar "Atualizar Dados";
+Verificar se a mensagem de erro foi retornada.
+
+### 2.1.4 - Cenário 04
+Sistema iniciado na tela principal;
+Ter um aluno cadastrado;
+Selecionar a opção "Atualizar Aluno";
+Verificar se o campo "Nome" não está preenchido;
+Selecionar "Atualizar Dados";
+Verificar se a mensagem de erro foi retornada.
+
+
+# 3 - Testes buscar aluno
+Cenários: Cenário 01 - Fluxo principal;	
+Cenário 02 - Fluxo principal - Fluxo alternativo 4.1.
+
+Cenário | 01 | 02
+Registro Cbj | Não preenchido | Não Preenchido
+Nome | Preenchido | Preenchido
+Pós-condição | Retorna lista de possíveis alunos procurados. | Erro: Nenhum aluno foi encontrado com os dados fornecidos
+
+## 3.1 - Testes
 Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
 
-Nome: José da Silva
-Registro Cbj: 1123
-CPF: 421.400.500-70
-E-mail: [jose.silva@hotmail.com](mailto:jose.silva@hotmail.com)
-RG: 38.573.379-3
-Órgão Expedidor: SSP
-Data de Nascimento: 15/01/1992
-Telefone 1: (11) 2784-1150
-Telefone 2: (11) 2785-1130
-1.2.3.1 - Cenário 01
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que o aluno tenha sido cadastrado previamente.
-Selecionar a opção "Atualizar Aluno"
-Após exibir a tela de atualização de aluno:
-Verificar se o campo "Registro Cbj" não está preenchido
-Preencher o campo "Registro Cbj" = 1123
-Verificar se foram retornados os dados do aluno José da Silva
-Atualizar o registro do aluno fornecendo os novos dados:
-Preencher o campo "Nome" = José da Silva Oliveira
-Selecionar a opção "Atualizar Dados"
-Verificar se foi retornada uma mensagem confirmando a atualização dos dados do aluno.
-1.2.3.2 - Cenário 02
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que o aluno tenha sido cadastrado previamente.
-Selecionar a opção "Atualizar Aluno"
-Após exibir a tela de atualização de aluno:
-Verificar se o campo de número de registro do aluno não está preenchido
-Selecionar a opção "Procurar Aluno"
-Após exibir a tela de busca de aluno:
+### 3.1.1 - Cenário 01
+Sistema iniciado na tela principal;
+Ter um aluno cadastrado;
+Selecionar "Pesquisar Aluno";
 Verificar se os campos estão vazios
-Preencher o campo "Nome" = José da Silva
-Selecionar a opção "Buscar"
-Verificar se o aluno José da Silva consta na lista de possíveis alunos retornada
-Selecionar o aluno José da Silva
-Após exibir a tela de atualização do aluno:
-Verificar se foram retornados os dados do aluno José da Silva
-Atualizar o registro do aluno fornecendo os dados atualizados:
-Preencher o campo "Nome" = Jose da Silva Oliveira
-Selecionar a opção "Atualizar Dados"
-Verificar se foi retornada uma mensagem confirmando a atualização dos dados do aluno.
-1.2.3.3 - Cenário 03
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que o aluno tenha sido cadastrado previamente.
-Selecionar a opção "Atualizar Aluno"
-Após exibir a tela de atualização de aluno:
-Verificar se o campo "Registro Cbj" não está preenchido
-Preencher o campo "Registro Cbj" = 1123
-Verificar se foram retornados os dados do aluno José da Silva
-Atualizar o registro do aluno fornecendo os novos dados:
-Preencher o campo "Nome" = $Joao 123
-Selecionar a opção "Atualizar Dados"
-Verificar se foi retornada uma mensagem informando que foram fornecidos dados inválidos e que eles precisam ser corrigidos.
-1.2.3.4 - Cenário 04
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que o aluno tenha sido cadastrado previamente.
-Selecionar a opção "Atualizar Aluno"
-Após exibir a tela de atualização de aluno:
-Verificar se o campo "Registro Cbj" não está preenchido
-Preencher o campo "Registro Cbj" = 1123
-Verificar se foram retornados os dados do aluno José da Silva
-Atualizar o registro do aluno fornecendo os novos dados:
-Deixar vazio o campo "Nome" = ""
-Selecionar a opção "Atualizar Dados"
-Verificar se foi retornada uma mensagem informando que dados obrigatórios não foram fornecidos e que eles precisam ser preenchidos.
+Manter vazio o campo "Registro Cbj";
+Preencher o campo "Nome" com "Jefferson";
+Selecionar "Buscar";
+Verificar se a lista de alunos com o mesmo nome foi retornada.
 
-
-1.3 - E4: Buscar Aluno
-1.3.1 - Tabela de Cenários
-Cenários	Sequência de Fluxos
-Cenário 01	Fluxo principal	
-Cenário 02	Fluxo principal	Fluxo alternativo 4.a
-1.3.2 - Tabela de Decisão
-Tabela de Decisão
-Cenário	01	02
-Registro Cbj	Não preenchido	Não Preenchido
-Nome	Preenchido	Preenchido
-Pós-condição	Retorna lista de possíveis alunos procurados.	Erro: Nenhum aluno foi encontrado com os dados fornecidos
-1.3.3 - Roteiro de Teste
-Considerar nos roteiros de teste desse caso de uso que apenas o aluno abaixo está cadastrado:
-
-Nome: José da Silva
-Registro Cbj: 1123
-CPF: 421.400.500-70
-E-mail: [jose.silva@hotmail.com](mailto:jose.silva@hotmail.com)
-RG: 38.573.379-3
-Órgão Expedidor: SSP
-Data de Nascimento: 15/01/1992
-Telefone 1: (11) 2784-1150
-Telefone 2: (11) 2785-1130
-1.3.3.1 - Cenário 01
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que o aluno tenha sido cadastrado previamente.
-Selecionar a opção "Pesquisar Aluno"
-Após exibir a tela de busca de aluno:
+### 3.1.2 - Cenário 02
+Sistema iniciado na tela principal;
+Ter um aluno cadastrado;
+Selecionar "Pesquisar Aluno";
 Verificar se os campos estão vazios
-Manter vazio o campo "Registro Cbj" = ""
-Preencher o campo "Nome" = José da Silva
-Selecionar a opção "Buscar"
-Verificar se foi retornada uma lista de possíveis alunos procurados.
-1.3.3.2 - Cenário 02
-Assegurar que o sistema esteja iniciado na tela principal.
-Assegurar que o aluno tenha sido cadastrado previamente.
-Selecionar a opção "Pesquisar Aluno"
-Após exibir a tela de busca de aluno:
-Verificar se os campos estão vazios
-Manter vazio o campo "Registro Cbj" = ""
-Preencher o campo "Nome" = Joaquim Mendes
-Selecionar a opção "Buscar"
-Verificar se foi retornada uma mensagem informando que não foram encontrados alunos com os dados fornecidos.
+Manter vazio o campo "Registro Cbj";
+Preencher o campo "Nome" com "Jefferson";
+Selecionar "Buscar";
+Verificar se a mensagem de erro de que nenhum aluno foi encontrado seja exibida.
+
+# 4 - Testes adicionar professor
+Cenários: Cenário 01 - Fluxo principal;	
+Cenário 02 - Fluxo principal	- Fluxo alternativo 3.1;
+Cenário 03 - Fluxo principal	- Fluxo alternativo 6.1;
+Cenário 04 - Fluxo principal	- Fluxo alternativo 6.2;
+
+Cenário | 01 | 02 | 03 | 04
+-- | -- | -- | -- | --
+Professor já possui registro como aluno | Não | Sim | Não | Não
+Registro Cbj | Válido | Válido | Válido | Não preenchido
+Nome | Válido | Válido | Inválido | Válido
+CPF | Válido | Válido | Inválido | Não preenchido
+RG | Válido | Válido | Inválido | Válido
+Órgão Emissor | Válido | Válido | Válido | Válido
+E-mail | Válido | Válido | Válido | Válido
+Data de nascimento | Válido | Válido | Válido | Válido
+Telefone 1 | Válido | Válido | Válido | Válido
+Telefone 2 | Válido | Válido | Válido | Válido
+Telefone 2 | Válido | Válido | Válido | Válido
+Entidades | Válido | Válido | Válido | Válido
+Pós-condição | Cadastrado | Cadastrado | Erro: Dados inválidos. | Erro: Dados obrigatórios estão faltando.
 
 
-1.4 - E5: Adicionar Professor
-1.4.1 - Tabela de Cenários
-Cenários	Sequência de Fluxos
-Cenário 01	Fluxo principal	
-Cenário 02	Fluxo principal	Fluxo alternativo 3.a
-Cenário 03	Fluxo principal	Fluxo alternativo 6.a
-Cenário 04	Fluxo principal	Fluxo alternativo 6.b
-1.4.2 - Tabela de Decisão
-Tabela de Decisão
-Cenário	01	02	03	04
-Professor já possui registro como aluno	Não	Sim	Não	Não
-Registro Cbj	Válido	Válido	Válido	Não preenchido
-Nome	Válido	Válido	Inválido	Válido
-CPF	Válido	Válido	Inválido	Não preenchido
-RG	Válido	Válido	Inválido	Válido
-Órgão Emissor	Válido	Válido	Válido	Válido
-E-mail	Válido	Válido	Válido	Válido
-Data de nascimento	Válido	Válido	Válido	Válido
-Telefone 1	Válido	Válido	Válido	Válido
-Telefone 2	Válido	Válido	Válido	Válido
-Telefone 2	Válido	Válido	Válido	Válido
-Entidades	Válido	Válido	Válido	Válido
-Pós-condição	Cadastrado	Cadastrado	Erro: dados inválidos
-Solicita que os dados inválidos sejam corrigidos.	Erro: dados obrigatórios faltantes
-Solicita que os dados obrigatórios sejam preenchidos.
-1.4.3 - Roteiro de Teste
-Considerar nos roteiros de teste desse caso de uso que:
+## 4.1 - Testes
 
-Apenas o aluno abaixo está cadastrado:
-Nome: Reginaldo Borba
-Registro Cbj: 1532
-CPF: 373.229.570-24
-E-mail: [reginaldo.borba@gmail.com](mailto:reginaldo.borba@gmail.com)
-RG: 34.497.982-9
-Órgão Expedidor: SSP
-Data de Nascimento: 20/05/1976
-Telefone 1: (95) 2249-1294
-Telefone 2: (98) 3422-5862
-Apenas a entidade abaixo está cadastrada
-Nome: Escola de Judô de SP
-CNPJ: 53.557.364/0001-33
-Fone 1: (88) 2236-7495
-Fone 2: (62) 2873-3737
-1.4.3.1 - Cenário 01
-Assegurar que o sistema esteja iniciado na tela principal.
-Selecionar a opção "Cadastrar Professor"
-Após exibir a tela de cadastro de professor:
-Verificar se os campos estão vazios
-Verificar se foi retornada uma mensagem de confirmação perguntando se o professor já possui registro de aluno
-Negar a mensagem retornada selecionando a opção "Não"
-Preencher o campo "Registro Cbj" = 1583
-Preencher o campo "Nome" = Leandro Souza
-Preencher o campo "CPF" = 869.559.830-67
-Preencher o campo "RG" = 12.405.733-0
-Preencher o campo "Órgão Emissor" = SSP
-Preencher o campo "E-mail" = [leandro.souza@gmail.com](mailto:leandro.souza@gmail.com)
-Preencher o campo "Data de nascimento" = 20/05/2002
-Preencher o campo "Telefone 1" = (65) 2736-1335
-Preencher o campo "Telefone 2" = (99) 3566-8584
-Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP
-Selecionar a opção "Confirmar cadastro"
+### 4.1.1 - Cenário 01
+Sistema iniciado na tela principal;
+Selecionar "Cadastrar Professor";
+Verificar se os campos estão vazios;
+Verificar se o professor já possui registro de aluno;
+Selecionar a opção "Não";
+Preencher o campo "Registro Cbj" = 1583;
+Preencher o campo "Nome" = Leandro Souza;
+Preencher o campo "CPF" = 869.559.830-67;
+Preencher o campo "RG" = 12.405.733-0;
+Preencher o campo "Órgão Emissor" = SSP;
+Preencher o campo "E-mail" = [leandro.souza@gmail.com](mailto:leandro.souza@gmail.com);
+Preencher o campo "Data de nascimento" = 20/05/2002;
+Preencher o campo "Telefone 1" = (65) 2736-1335;
+Preencher o campo "Telefone 2" = (99) 3566-8584;
+Selecionar as entidades em que o professor ministra aulas = Escola de Judô de SP;
+Selecionar a opção "Confirmar cadastro";
 Verificar se foi confirmado o cadastro do professor e se o seu número de filiado foi fornecido.
+
+
 1.4.3.2 - Cenário 02
 Assegurar que o sistema esteja iniciado na tela principal.
 Selecionar a opção "Cadastrar Professor"
